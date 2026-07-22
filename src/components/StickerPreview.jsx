@@ -1,5 +1,5 @@
 import React from 'react'
-import './StickerPreview.css'
+import '../styles/StickerPreview.css'
 
 export default function StickerPreview({ serialNo, versionNo, onPrint, canPrint }) {
   const today = new Date().toLocaleDateString('en-IN', {

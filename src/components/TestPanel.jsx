@@ -1,6 +1,6 @@
 import React from 'react'
 import TestStep from './TestStep'
-import './TestPanel.css'
+import '../styles/TestPanel.css'
 
 export default function TestPanel({ steps, activeStep, awaitingPass, overallResult, onRun }) {
   return (

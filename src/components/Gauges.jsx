@@ -1,5 +1,5 @@
 import React from 'react'
-import './Gauges.css'
+import '../styles/Gauges.css'
 
 const GAUGES = [
   { key: 'vin',   label: 'V in',    unit: 'V',  lo: 205, hi: 255,  warn: [179, 275],  decimals: 1 },

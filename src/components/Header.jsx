@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react'
-import './Header.css'
+import '../styles/Header.css'
 
 export default function Header({ wsConnected }) {
   const [now, setNow] = useState(new Date())

@@ -37,13 +37,11 @@
 }
 .step-icon { font-size: 18px; line-height: 1; }
 
-/* glows */
 .glow-green  { filter: drop-shadow(0 0 5px var(--green)); }
 .glow-red    { filter: drop-shadow(0 0 5px var(--red)); }
 .glow-yellow { filter: drop-shadow(0 0 5px var(--yellow)); }
 .glow-orange { filter: drop-shadow(0 0 5px var(--orange)); }
 
-/* spinner */
 .spinner {
   display: inline-block;
   width: 18px;
@@ -73,7 +71,6 @@
   letter-spacing: 1px;
 }
 
-/* run button */
 .step-btn {
   padding: 6px 16px;
   border-radius: 6px;

@@ -1,5 +1,5 @@
 import React from 'react'
-import './DeviceInfo.css'
+import '../styles/DeviceInfo.css'
 
 export default function DeviceInfo({ serialNo, versionNo }) {
   return (

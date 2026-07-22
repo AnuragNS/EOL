@@ -96,7 +96,6 @@
   margin-top: 1px;
 }
 
-/* last 3 cols if 7 items: span last row */
 @media (max-width: 1200px) {
   .gauges-grid { grid-template-columns: repeat(4, 1fr); }
 }

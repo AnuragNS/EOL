@@ -1,5 +1,5 @@
 import React from 'react'
-import './TestStep.css'
+import '../styles/TestStep.css'
 
 const STATUS_CONFIG = {
   idle:     { icon: '○', color: 'var(--muted)',   label: 'IDLE',    glow: '' },

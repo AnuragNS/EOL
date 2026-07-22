@@ -1,5 +1,5 @@
 import React from 'react'
-import './ActionBar.css'
+import '../styles/ActionBar.css'
 
 export default function ActionBar({
   awaitingPass, hasFail, faultMsg, canExport,

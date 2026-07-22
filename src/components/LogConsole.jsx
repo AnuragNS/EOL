@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react'
-import './LogConsole.css'
+import '../styles/LogConsole.css'
 
 const TYPE_COLOR = {
   info:  'var(--text)',

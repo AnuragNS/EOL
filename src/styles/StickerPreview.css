@@ -40,7 +40,6 @@
 }
 .sticker-print-btn.enabled:hover { filter: brightness(1.2); }
 
-/* The sticker itself */
 .sticker-body {
   margin: 16px auto;
   width: 220px;
@@ -97,7 +96,6 @@
   border-radius: 4px;
 }
 
-/* Print styles — only sticker prints */
 @media print {
   body > * { display: none !important; }
   .printable-sticker {
