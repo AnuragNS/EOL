@@ -1,0 +1,39 @@
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.app-main {
+  display: flex;
+  gap: 20px;
+  padding: 20px 24px 24px;
+  flex: 1;
+  align-items: flex-start;
+}
+
+.left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 490px;
+  min-width: 490px;
+}
+
+.right-col {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  /* Stick to top */
+  position: sticky;
+  top: 20px;
+}
+
+@media (max-width: 1000px) {
+  .app-main    { flex-direction: column; }
+  .left-col    { width: 100%; min-width: unset; }
+  .right-col   { position: static; }
+}

@@ -1,0 +1,6 @@
+websockets>=12.0
+pyvisa>=1.14.1
+python-can>=4.3.1
+openpyxl>=3.1.2
+pandas>=2.2.0
+pywin32>=306

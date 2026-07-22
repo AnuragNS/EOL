@@ -1,0 +1,49 @@
+.result-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 10px;
+  border: 2px solid;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  transition: all 0.3s;
+}
+
+.result-bar.pending {
+  border-color: var(--muted);
+  color: var(--yellow);
+  background: rgba(255,214,0,0.04);
+}
+.result-bar.pass {
+  border-color: var(--green);
+  color: var(--green);
+  background: rgba(0,230,118,0.08);
+  box-shadow: 0 0 20px rgba(0,230,118,0.2);
+}
+.result-bar.fail {
+  border-color: var(--red);
+  color: var(--red);
+  background: rgba(255,23,68,0.08);
+  box-shadow: 0 0 20px rgba(255,23,68,0.2);
+}
+
+.rb-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+.pulse .rb-dot {
+  animation: blink 1s ease-in-out infinite;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.2; }
+}
+
+.rb-label { line-height: 1; }

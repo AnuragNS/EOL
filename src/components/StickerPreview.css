@@ -1,0 +1,111 @@
+.sticker-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.sticker-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  background: var(--surface2);
+  border-bottom: 1px solid var(--border);
+}
+.sticker-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 2px;
+}
+.sticker-print-btn {
+  padding: 5px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: not-allowed;
+  transition: all 0.15s;
+}
+.sticker-print-btn.enabled {
+  border-color: var(--gold);
+  color: var(--gold);
+  cursor: pointer;
+  background: rgba(240,192,64,0.08);
+  box-shadow: 0 0 10px rgba(240,192,64,0.2);
+}
+.sticker-print-btn.enabled:hover { filter: brightness(1.2); }
+
+/* The sticker itself */
+.sticker-body {
+  margin: 16px auto;
+  width: 220px;
+  background: #fff;
+  color: #000;
+  border-radius: 6px;
+  padding: 12px 14px;
+  font-family: 'Share Tech Mono', monospace;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  position: relative;
+}
+.sk-company {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #333;
+  text-align: center;
+}
+.sk-product {
+  font-size: 13px;
+  font-weight: 900;
+  text-align: center;
+  color: #000;
+  margin-top: 2px;
+}
+.sk-divider {
+  height: 1px;
+  background: #ccc;
+  margin: 6px 0;
+}
+.sk-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  margin: 3px 0;
+}
+.sk-field { color: #555; }
+.sk-val   { font-weight: 700; color: #000; }
+.sk-qr-placeholder {
+  margin-top: 8px;
+  display: flex;
+  justify-content: center;
+}
+.sk-qr-inner {
+  width: 50px;
+  height: 50px;
+  border: 2px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  color: #555;
+  border-radius: 4px;
+}
+
+/* Print styles — only sticker prints */
+@media print {
+  body > * { display: none !important; }
+  .printable-sticker {
+    display: block !important;
+    position: fixed;
+    top: 0; left: 0;
+    margin: 0;
+    box-shadow: none;
+    width: 220px;
+  }
+}

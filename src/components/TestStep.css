@@ -1,0 +1,101 @@
+.test-step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.2s;
+}
+.test-step:last-child { border-bottom: none; }
+.test-step.active-step { background: rgba(61,90,254,0.06); }
+.test-step.running     { background: rgba(255,214,0,0.04); }
+.test-step.pass        { background: rgba(0,230,118,0.04); }
+.test-step.fail        { background: rgba(255,23,68,0.06); }
+
+.step-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.step-indicator {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.step-icon { font-size: 18px; line-height: 1; }
+
+/* glows */
+.glow-green  { filter: drop-shadow(0 0 5px var(--green)); }
+.glow-red    { filter: drop-shadow(0 0 5px var(--red)); }
+.glow-yellow { filter: drop-shadow(0 0 5px var(--yellow)); }
+.glow-orange { filter: drop-shadow(0 0 5px var(--orange)); }
+
+/* spinner */
+.spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255,214,0,0.2);
+  border-top-color: var(--yellow);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.step-label-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.step-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  font-family: 'Share Tech Mono', monospace;
+}
+.step-status-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* run button */
+.step-btn {
+  padding: 6px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: not-allowed;
+  letter-spacing: 0.5px;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+.step-btn.btn-active {
+  background: var(--indigo);
+  border-color: var(--indigo);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(61,90,254,0.4);
+}
+.step-btn.btn-active:hover {
+  background: #5472ff;
+  box-shadow: 0 0 18px rgba(61,90,254,0.6);
+}
+.step-btn.btn-active:active { transform: scale(0.97); }

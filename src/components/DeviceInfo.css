@@ -1,0 +1,35 @@
+.device-info {
+  display: flex;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 18px;
+  gap: 0;
+}
+.di-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+}
+.di-label {
+  font-size: 10px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+.di-value {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 16px;
+  color: var(--muted);
+  transition: color 0.3s;
+}
+.di-active  { color: var(--violet); text-shadow: 0 0 8px rgba(160,112,240,0.5); }
+.di-product { color: var(--cyan); font-size: 13px; }
+.di-divider {
+  width: 1px;
+  height: 36px;
+  background: var(--border);
+  margin: 0 16px;
+}

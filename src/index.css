@@ -1,0 +1,31 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:        #0a0a0f;
+  --surface:   #0f0f1a;
+  --surface2:  #14142a;
+  --border:    #1e1e3a;
+  --gold:      #f0c040;
+  --silver:    #c0c8d8;
+  --violet:    #a070f0;
+  --cyan:      #00e5ff;
+  --green:     #00e676;
+  --red:       #ff1744;
+  --orange:    #ff6d00;
+  --yellow:    #ffd600;
+  --indigo:    #3d5afe;
+  --text:      #e0e0f0;
+  --muted:     #5a5a7a;
+}
+
+html, body, #root {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+}
+
+/* scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
